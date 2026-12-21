@@ -16,7 +16,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/admost/AMR-IOS-SDK.git", from: "1.6.2"),
-        .package(url: "https://github.com/InMobi/InMobiSDK-Swift-Package.git", .exact("11.5.0"))
+        .package(url: "https://github.com/InMobi/InMobiSDK-Swift-Package.git", .exact("11.6.0"))
     ],
     targets: [
         .target(
@@ -34,8 +34,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AMRAdapterInmobiLib",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-INMOBI/releases/download/11.5.0/AMRAdapterInmobi.xcframework.zip",
-            checksum: "bb4b13b81ee9b0c7ef21febd5df8c4679386776ae5c8e2ff23bd309aedbe50df"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-INMOBI/releases/download/11.6.0/AMRAdapterInmobi.xcframework.zip",
+            checksum: "e8be786b6c09eaa8ad59bcffc34051024cc887c9a8a525cc4b18c4d524303526"
         )
     ]
 )

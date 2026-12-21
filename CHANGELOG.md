@@ -3,6 +3,10 @@
 Changelog for AMRAdapterInmobi. 
 InMobiSDK [changelog](https://support.inmobi.com/monetize/download-sdk/ios-changelogs)
 
+## [11.6.0] - 2026-12-21
+### Updated
+- Official release for InMobiSDK 11.6.0 (Swift Package Manager only; InMobiSDK 11.6.0 is not on CocoaPods)
+
 ## [11.5.0] - 2026-10-05
 ### Updated
 - Official release for InMobiSDK 11.5.0
